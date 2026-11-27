@@ -5,7 +5,7 @@
   "defaultValue": null,
   "description": "Server operating system",
   "required": "Yes",
-  "example": "ubuntu / openeuler",
+  "example": "openeuler",
   "sortOrder": 1
  },
  {
@@ -95,7 +95,7 @@
   "defaultValue": null,
   "description": "Base image operating system",
   "required": "Yes",
-  "example": "ubuntu / openeuler",
+  "example": "openeuler",
   "sortOrder": 11
  },
  {
@@ -104,7 +104,7 @@
   "defaultValue": null,
   "description": "Operating system version",
   "required": "Yes",
-  "example": "22.04 / 24.03",
+  "example": "24.03",
   "sortOrder": 12
  },
  {
@@ -203,7 +203,7 @@
   "defaultValue": null,
   "description": "Base image operating system and version",
   "required": "Yes",
-  "example": "ubuntu22.04 / openeuler24.03",
+  "example": "openeuler24.03",
   "sortOrder": 23
  },
  {
@@ -275,7 +275,7 @@
   "defaultValue": "openeuler24.03",
   "description": "Operating system: `openeuler24.03`",
   "required": "No",
-  "example": "openeuler24.03 / ubuntu22.04",
+  "example": "openeuler24.03",
   "sortOrder": 31
  },
  {
@@ -392,7 +392,7 @@
   "defaultValue": null,
   "description": "Base image operating system and version",
   "required": "Yes",
-  "example": "ubuntu22.04 / openeuler24.03",
+  "example": "openeuler24.03",
   "sortOrder": 44
  },
  {

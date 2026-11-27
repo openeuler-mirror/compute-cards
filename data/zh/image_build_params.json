@@ -5,7 +5,7 @@
   "defaultValue": null,
   "description": "服务器操作系统",
   "required": "是",
-  "example": "ubuntu / openeuler",
+  "example": "openeuler",
   "sortOrder": 1
  },
  {
@@ -95,7 +95,7 @@
   "defaultValue": null,
   "description": "基础镜像操作系统",
   "required": "是",
-  "example": "ubuntu / openeuler",
+  "example": "openeuler",
   "sortOrder": 11
  },
  {
@@ -104,7 +104,7 @@
   "defaultValue": null,
   "description": "操作系统版本",
   "required": "是",
-  "example": "22.04 / 24.03",
+  "example": "24.03",
   "sortOrder": 12
  },
  {
@@ -203,7 +203,7 @@
   "defaultValue": null,
   "description": "基础镜像操作系统及版本",
   "required": "是",
-  "example": "ubuntu22.04 / openeuler24.03",
+  "example": "openeuler24.03",
   "sortOrder": 23
  },
  {
@@ -275,7 +275,7 @@
   "defaultValue": "openeuler24.03",
   "description": "操作系统",
   "required": "否",
-  "example": "openeuler24.03 / ubuntu22.04",
+  "example": "openeuler24.03",
   "sortOrder": 31
  },
  {
@@ -392,7 +392,7 @@
   "defaultValue": null,
   "description": "基础镜像操作系统及版本",
   "required": "是",
-  "example": "ubuntu22.04 / openeuler24.03",
+  "example": "openeuler24.03",
   "sortOrder": 44
  },
  {
