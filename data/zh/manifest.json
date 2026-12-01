@@ -1,6 +1,6 @@
 {
  "version": "2026-11-05",
- "generatedAt": "2026-11-27T09:46:23",
+ "generatedAt": "2026-12-01T16:29:23",
  "frameworkSeats": {
   "vllm": "infer",
   "mindie": "infer",
@@ -8,7 +8,7 @@
   "mindspore": "train"
  },
  "counts": {
-  "cardOs": 18,
+  "cardOs": 19,
   "aiCardPlannedOs": 0,
   "aiCardProducts": 7,
   "cards": 7,
