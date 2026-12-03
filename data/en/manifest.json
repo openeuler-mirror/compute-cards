@@ -1,9 +1,9 @@
 {
  "version": "2026-11-05",
- "generatedAt": "2026-11-27T09:46:23",
+ "generatedAt": "2026-12-03T20:15:15",
  "language": "en",
  "counts": {
-  "ai_card_os": 18,
+  "ai_card_os": 19,
   "ai_card_planned_os": 0,
   "ai_card_products": 7,
   "ai_cards": 7,
@@ -28,7 +28,7 @@
   "model_series": 92,
   "models": 125,
   "quant_levels": 5,
-  "roadmap_items": 34,
+  "roadmap_items": 35,
   "train_commands": 306,
   "train_deploy_commands": 402,
   "infer_deploy_guides": 108,

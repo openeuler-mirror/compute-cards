@@ -18,6 +18,12 @@
   "sortOrder": 3
  },
  {
+  "cardId": "atlas-300i-duo",
+  "osVersion": "openEuler 24.03 LTS SP1",
+  "arch": "aarch64",
+  "sortOrder": 4
+ },
+ {
   "cardId": "atlas-800i-a2",
   "osVersion": "openEuler 22.03 LTS",
   "arch": "aarch64",
