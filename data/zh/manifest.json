@@ -1,6 +1,6 @@
 {
  "version": "2026-11-05",
- "generatedAt": "2026-12-01T16:29:23",
+ "generatedAt": "2026-12-03T20:15:15",
  "frameworkSeats": {
   "vllm": "infer",
   "mindie": "infer",
@@ -33,7 +33,7 @@
   "series": 92,
   "models": 125,
   "quantLevels": 5,
-  "roadmapItems": 34,
+  "roadmapItems": 35,
   "trainCommands": 306,
   "trainDeployCommands": 402,
   "inferDeployGuides": 108,

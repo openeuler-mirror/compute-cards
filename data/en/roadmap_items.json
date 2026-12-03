@@ -440,5 +440,18 @@
   "quarter": "2026-Q4",
   "link": "https://www.openeuler.org/zh/news/20261019-openEuler-P800/20261019-openEuler-P800",
   "source": "openEuler community article"
+ },
+ {
+  "id": "R035",
+  "zone": "model",
+  "title": "Kimi K3.1 Pro completes openEuler Ascend inference adaptation",
+  "description": "",
+  "status": "done",
+  "eventOn": "2026-12-02",
+  "year": 2026,
+  "month": 12,
+  "quarter": "2026-Q4",
+  "link": "https://mp.weixin.qq.com/s/43sI0j4DAnT6hCRItEttzA",
+  "source": "openEuler community article"
  }
 ]
